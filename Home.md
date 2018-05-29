@@ -1,6 +1,3 @@
-**Project: Hangman with GUI** --- Gloria, Charles, Nathaniel, Rohit
+**Project: Hangman with GUI** --- Gloria, Charles, Nathaniel, Rohit, Jeffery
 
-Goals for the end of the week:
-* Create hangman classes and methods
-* Learn about GUI
-* Find images for the GUI
+Organize code and prepare presentation
